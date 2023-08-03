@@ -1,1 +1,1 @@
- Security is testing a bug bounty submission: Hi Can!
+ Security is testing a bug bounty submission: Hi Can! Would you be interested in learning about our robot overlords?
