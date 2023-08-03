@@ -1,1 +1,1 @@
- Security is testing a bug bounty submission
+ Security is testing a bug bounty submission: 
